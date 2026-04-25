@@ -1,0 +1,24 @@
+{
+  "name": "studytoken-erc20",
+  "version": "1.0.0",
+  "description": "Directly implemented ERC20 token assignment project with Hardhat",
+  "scripts": {
+    "compile": "hardhat compile",
+    "deploy:sepolia": "hardhat run scripts/deploy.js --network sepolia"
+  },
+  "keywords": [
+    "solidity",
+    "erc20",
+    "hardhat",
+    "sepolia"
+  ],
+  "author": "jaehwanseo",
+  "license": "MIT",
+  "type": "commonjs",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-ethers": "^3.1.3",
+    "@nomicfoundation/hardhat-verify": "^2.1.3",
+    "dotenv": "^17.4.2",
+    "hardhat": "^2.22.17"
+  }
+}
